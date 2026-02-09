@@ -20,31 +20,9 @@
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-.modal-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.modal-content h2 {
+  margin-top: 0;
   margin-bottom: 20px;
-}
-
-.modal-header h2 {
-  margin: 0;
-  color: #2c3e50;
-}
-
-.close-btn {
-  background: none;
-  border: none;
-  font-size: 30px;
-  cursor: pointer;
-  color: #999;
-  line-height: 1;
-  padding: 0;
-  width: 30px;
-  height: 30px;
-}
-
-.close-btn:hover {
   color: #333;
 }
 
@@ -54,16 +32,16 @@
 
 .form-group label {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
   color: #555;
   font-weight: 500;
 }
 
 .form-group input {
   width: 100%;
-  padding: 12px;
+  padding: 10px;
   border: 1px solid #ddd;
-  border-radius: 5px;
+  border-radius: 4px;
   font-size: 14px;
   box-sizing: border-box;
 }
@@ -73,7 +51,7 @@
   border-color: #3498db;
 }
 
-.error-text {
+.error {
   color: #e74c3c;
   font-size: 12px;
   display: block;
@@ -82,18 +60,19 @@
 
 .modal-actions {
   display: flex;
-  gap: 10px;
   justify-content: flex-end;
+  gap: 10px;
   margin-top: 25px;
 }
 
-.cancel-btn, .save-btn {
+.cancel-btn,
+.save-btn {
   padding: 10px 20px;
   border: none;
-  border-radius: 5px;
+  border-radius: 4px;
   cursor: pointer;
   font-size: 14px;
-  font-weight: 500;
+  transition: background 0.3s;
 }
 
 .cancel-btn {
@@ -106,10 +85,10 @@
 }
 
 .save-btn {
-  background: #27ae60;
+  background: #3498db;
   color: white;
 }
 
 .save-btn:hover {
-  background: #229954;
+  background: #2980b9;
 }
